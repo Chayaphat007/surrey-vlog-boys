@@ -29,7 +29,7 @@ const Index = () => {
               variant="hero" 
               size="lg"
               className="w-full sm:w-auto"
-              onClick={() => window.open('https://youtube.com/@fusechayaphat', '_blank')}
+              onClick={() => window.open('https://www.youtube.com/channel/UCehRYv_ySK1iESJW7rJU3dA', '_blank')}
             >
               <Youtube className="mr-2 h-5 w-5" />
               Subscribe on YouTube
@@ -88,7 +88,7 @@ const Index = () => {
               <Card 
                 key={index} 
                 className="overflow-hidden shadow-soft hover:shadow-accent transition-all duration-300 hover:scale-105 cursor-pointer"
-                onClick={() => window.open('https://youtube.com/@fusechayaphat', '_blank')}
+                onClick={() => window.open('https://www.youtube.com/channel/UCehRYv_ySK1iESJW7rJU3dA', '_blank')}
               >
                 <div className="aspect-video bg-gradient-primary flex items-center justify-center">
                   <Youtube className="h-12 w-12 text-primary-foreground" />
@@ -115,7 +115,7 @@ const Index = () => {
           <Button 
             size="lg"
             variant="secondary"
-            onClick={() => window.open('https://youtube.com/@fusechayaphat', '_blank')}
+            onClick={() => window.open('https://www.youtube.com/channel/UCehRYv_ySK1iESJW7rJU3dA', '_blank')}
           >
             <Youtube className="mr-2 h-5 w-5" />
             Subscribe Now
@@ -131,21 +131,21 @@ const Index = () => {
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => window.open('https://youtube.com/@fusechayaphat', '_blank')}
+              onClick={() => window.open('https://www.youtube.com/channel/UCehRYv_ySK1iESJW7rJU3dA', '_blank')}
             >
               <Youtube className="h-6 w-6" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => window.open('https://instagram.com/fusechayaphat', '_blank')}
+              onClick={() => window.open('https://www.instagram.com/fuse_chayaphat/', '_blank')}
             >
               <Instagram className="h-6 w-6" />
             </Button>
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => window.location.href = 'mailto:fusechayaphat@gmail.com'}
+              onClick={() => window.location.href = 'mailto:phanphaenc@gmail.com'}
             >
               <Mail className="h-6 w-6" />
             </Button>
